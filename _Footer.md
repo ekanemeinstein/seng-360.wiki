@@ -38,6 +38,6 @@ February 13th: Meeting from 1-3pm to discuss project steps, project work for Eve
 
 February 23rd: 1pm meeting and we met with the news we were using the wrong repository, all our actions were unable for use as the real repository was unfit for our legacy system project. There were lots of actions already with lots of development in the main repository so we needed to seek out a new system. We emailed the TA and got approved for the new system PyMessage, a student written system from 360.
 
-February 24th: Met at 11am and began repeating the steps of implementing the tasks and actions we have previously worked on throughout february on Eve to make it fit for our new system “PyMessage” on GitHub. All tasks and actions will be dated from february 24th as seen on the repo under our new legacy system. We worked on and off from 11am to 11pm.
+February 24th: Met at 11am and began repeating the steps of implementing the tasks and actions we have previously worked on throughout February on Eve to make it fit for our new system “PyMessage” on GitHub. All tasks and actions will be dated from February 24th as seen on the repo under our new legacy system. We worked on and off from 11am to 11pm.
 
 February 25th: Continuous testing from each group member and editing throughout the day.
