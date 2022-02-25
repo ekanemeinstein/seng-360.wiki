@@ -8,11 +8,20 @@ WE Project - Milestone 1
 
 2. The changes we had to make to move it to GitHub CI included 
 
+***
+
+
 3. The CI workflows we have setup include 
 
-4. A sample CI scenario walkthrough will follow the 
- 
+***
 
+
+4. A sample CI scenario walkthrough will follow the 
+
+
+***
+
+ 
 5. Team work log: 
 
 February 5th: Group meeting for Alejandro Torres-Martinez, Emmanuel Ekanem and Samuel Barrett to decide upon legacy system project. Meeting was from 1pm-3pm. We discussed and compared legacy systems we have researched ourselves. We narrowed our choices down to top 3 systems and will return in a future meeting to decide after more compare/contrast.
@@ -25,3 +34,5 @@ February 23rd: 1pm meeting and we met with the news we were using the wrong repo
 
 
 February 24th: Met at 11am and began repeating the steps of implementing the tasks and actions we have previously worked on throughout february on Eve to make it fit for our new system “PyMessage” on github. All tasks and actions will be dated from february 24th as seen on the repo under our new legacy system. We worked on and off from 11am-2pm. Then returned from 7pm to 11pm.
+
+February 25th: Continuous testing from each group member and editing throughout the day.
