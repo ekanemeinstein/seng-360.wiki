@@ -1,5 +1,8 @@
 WE Project - Milestone 1
 
+***
+
+
 1. After extensive research, we ultimately found an open source legacy system in early February named Eve that we got approved for, although upon further inspection we did not have the correct repository. The main repository had lots of actions already with lots of development. Therefore we decided upon a teammate's recommendation of his SENG360 project called PyMessage. PyMessage is an excellent selection as it was a student built messaging system through python, and it is more exciting to work on an expired system that was created by students instead of a large company as it is more grounded. The system was an excellent choice as it had no pre-built actions or workflows completed on github. Therefore it was a fresh start at a legacy system that was a working messaging system when active.
 
 
