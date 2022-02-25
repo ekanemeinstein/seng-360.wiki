@@ -19,11 +19,12 @@ The changes we had to make to move it to GitHub Continuous Integration (CI) incl
 
 
 3. CI workflows:
-The CI workflows we have setup include Push request/Pull triggered workflows. The workflows are written through our YAML files checked into our repository under workflows. Here are two yml files labeled pull_triggered which contains the triggered push/pull and server connection. The second workflow file features unit testing and in the jobs it installs dependencies and a server start. The workflow file is our source for CI workflows and we have been continuously adding new activities such as adding more test cases with pytest and installing more dependencies. Our workflow defines the events, jobs and actions organized accordingly. Our workflows jobs run on ubuntu, and are controlled by on: to determine when the workflows will run. 
+The CI workflows we have setup include Push request/Pull triggered workflows. The workflows are written through our YAML files checked into our repository under workflows. Here are currently three yml files with the first being "pull_triggered" which contains the triggered push/pull from master branch and verifies server connection. The second workflow file "testing-workflow" runs unit tests and in the jobs it installs dependencies and a establishes server connection. The third file "Labeled Trigger" runs the workflow upon a labeled request. The workflow file is our source for CI workflows and we have been continuously adding new activities such as adding more test cases with pytest and installing more dependencies. Our workflow defines the events, jobs and actions organized accordingly. Our workflows jobs run on ubuntu, and are controlled by on: to determine when the workflows will run. 
 
 ***
 
-4. 
+4. CI Change Scenario:
+
 A sample CI scenario walkthrough will follow running app unit tests through a pull. Admin group member attempts to pull a code feature. The workflow 'on:' triggers the workflow event, pulling from the master branch and now the job is triggered. The job requires a runner to run the job and in this case the chosen runner will run on ubuntu as it is our Linux host. Now the runner runs the workflow and all dependencies can be installed to allow for testing. Then the server is ran in a step and the connection is established. The test cases with PyTest now can run as the user intended. Below is the walkthrough of the build and its automatic completion with the yml file attached at the end. 
 
 "Unit testing" workflow to pull unit testing
@@ -32,9 +33,6 @@ Job action
 ![2](https://user-images.githubusercontent.com/46111936/155800236-71b306ae-0870-4bde-9693-93e2a0b03569.png)
 Workflow source code to trigger event and jobs
 ![3](https://user-images.githubusercontent.com/46111936/155800245-4c0d7026-b08f-4797-90df-04439e646293.png)
-
-
-
 
 ***
 
@@ -50,4 +48,4 @@ February 23rd: 1pm meeting and we met with the news we were using the wrong repo
 
 February 24th: Met at 11am and began repeating the steps of implementing the tasks and actions we have previously worked on throughout February on Eve to make it fit for our new system “PyMessage” on GitHub. All tasks and actions will be dated from February 24th as seen on the repo under our new legacy system. We worked on and off from 11am to 11pm.
 
-February 25th: Continuous testing from each group member and editing throughout the day.
+February 25th: Continuous testing from each group member and editing throughout the day.  Link to the github is added on Brightspaces. 
