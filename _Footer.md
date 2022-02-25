@@ -3,26 +3,28 @@ WE Project - Milestone 1
 ***
 
 
-1. 
+1. Introduction: 
+
 After extensive research, we ultimately found an open source legacy system in early February named Eve that we got approved for, although upon further inspection we did not have the correct repository. The main repository had lots of actions already with lots of development. Therefore we decided upon a teammate's recommendation of his SENG360 project called PyMessage. PyMessage is an excellent selection as it was a student built messaging system through python, and it is more exciting to work on an legacy system that was created by students instead of a large company as it is more grounded. The system was an excellent choice as it had no pre-built actions or workflows completed on GitHub. Therefore it was a fresh start at a legacy system that was a working messaging system when active.
 
 
 ***
 
 
-2. 
+2. Migration to CI:
+
 The changes we had to make to move it to GitHub Continuous Integration (CI) included writing a build script and unit tests. PyMessage although was working before it was not set up for CI. We had to ensure the CI could run with dependencies without error. As for some of the tests required for CI we needed to include server connection tests. The challenges we faced came from lack of tests and build scripts to prepare for CI. After spending time to write them, the system was able to be set up for CI and PyMessage was a suitable choice for the project.
 
 ***
 
 
-3. 
-The CI workflows we have setup include Push request/Pull triggered workflows. The workflows are written through our YAML files checked into our repository under workflows. This is our source for CI workflows and we have been continuously adding new activities such as running test cases with pytest, installing dependencies, server checking and server starting. Our workflow defines the events, jobs and actions organized accordingly. Our workflows jobs run on ubuntu, anbd are controlled by on: to determine when the workflows will run.
+3. CI workflows:
+The CI workflows we have setup include Push request/Pull triggered workflows. The workflows are written through our YAML files checked into our repository under workflows. Here are two yml files labeled pull_triggered which contains the triggered push/pull and server connection. The second workflow file features unit testing and in the jobs it installs dependencies and a server start. The workflow file is our source for CI workflows and we have been continuously adding new activities such as adding more test cases with pytest and installing more dependencies. Our workflow defines the events, jobs and actions organized accordingly. Our workflows jobs run on ubuntu, and are controlled by on: to determine when the workflows will run. 
 
 ***
 
 4. 
-A sample CI scenario walkthrough will follow running app tests through a pull. Admin group member attempts to pull a code feature. The workflow 'on:' triggers the workflow event, pulling from the master branch and now the job is triggered. The job requires a runner to run the job and in this case the chosen runner will run on ubuntu as it is our Linux host. Now the runner runs the workflow and all dependencies can be installed for testing. Then the server is ran in a step and the connection is established. The test cases with PyTest now can run as the user intended.  
+A sample CI scenario walkthrough will follow running app unit tests through a pull. Admin group member attempts to pull a code feature. The workflow 'on:' triggers the workflow event, pulling from the master branch and now the job is triggered. The job requires a runner to run the job and in this case the chosen runner will run on ubuntu as it is our Linux host. Now the runner runs the workflow and all dependencies can be installed to allow for testing. Then the server is ran in a step and the connection is established. The test cases with PyTest now can run as the user intended.  
 
 ***
 
