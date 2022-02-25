@@ -19,6 +19,7 @@ The changes we had to make to move it to GitHub Continuous Integration (CI) incl
 
 
 3. CI workflows:
+
 The CI workflows we have setup include Push request/Pull triggered workflows. The workflows are written through our YAML files checked into our repository under workflows. Here are currently three yml files with the first being "pull_triggered" which contains the triggered push/pull from master branch and verifies server connection. The second workflow file "testing-workflow" runs unit tests and in the jobs it installs dependencies and a establishes server connection. The third file "Labeled Trigger" runs the workflow upon a labeled request. The workflow file is our source for CI workflows and we have been continuously adding new activities such as adding more test cases with pytest and installing more dependencies. Our workflow defines the events, jobs and actions organized accordingly. Our workflows jobs run on ubuntu, and are controlled by on: to determine when the workflows will run. 
 
 ***
