@@ -26,7 +26,8 @@ The CI workflows we have setup include Push request/Pull triggered workflows. Th
 4. 
 A sample CI scenario walkthrough will follow running app unit tests through a pull. Admin group member attempts to pull a code feature. The workflow 'on:' triggers the workflow event, pulling from the master branch and now the job is triggered. The job requires a runner to run the job and in this case the chosen runner will run on ubuntu as it is our Linux host. Now the runner runs the workflow and all dependencies can be installed to allow for testing. Then the server is ran in a step and the connection is established. The test cases with PyTest now can run as the user intended.  
 
-![Screenshot (76)](https://user-images.githubusercontent.com/46111936/155799836-28552915-6898-4671-bca8-35ce18e3999a.png)
+![1](https://user-images.githubusercontent.com/46111936/155800040-6099152f-18fb-4a30-a43f-58dbb2246a01.png)
+
 
 
 ***
