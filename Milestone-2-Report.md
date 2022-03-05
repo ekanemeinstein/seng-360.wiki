@@ -19,3 +19,9 @@ Refactoring 1: describe the planned refactoring, describe which steps where perf
 ***
 
 Refactoring 2: …
+
+
+***
+Team Work Log:
+
+Meeting to discuss Milestone 2: March 5th 2022 3pm
